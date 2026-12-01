@@ -1,0 +1,148 @@
+[
+  {
+    "id": "primary-01",
+    "route": "primary",
+    "company_name": "Meadowbrook Equipment",
+    "query": "What should Meadowbrook Equipment do if a required record is missing before arrival?",
+    "gt": {
+      "sop_path": "sops/direct_075.docx",
+      "answer": "Open a HOLD ticket in Entry Exceptions and notify the shift lead.",
+      "relevant_chunk_ids": [
+        2
+      ],
+      "evidence": "U.S. Customs SOP | Direct 075\nCage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Entry Exceptions and notify the shift lead."
+    }
+  },
+  {
+    "id": "primary-02",
+    "route": "primary",
+    "company_name": "Millstone Textiles",
+    "query": "How should Millstone Textiles record country of origin when it differs from the ship-from country?",
+    "gt": {
+      "sop_path": "sops/direct_076.docx",
+      "answer": "Record manufacturing origin separately from ship-from country and escalate discrepancies.",
+      "relevant_chunk_ids": [
+        2
+      ],
+      "evidence": "U.S. Customs SOP | Direct 076\nCountry of origin: Record manufacturing origin separately from ship-from country. Escalate discrepancies."
+    }
+  },
+  {
+    "id": "primary-03",
+    "route": "primary",
+    "company_name": "Mossvale Produce",
+    "query": "What approval does Mossvale Produce need before a cross-OpCo transfer, and where should it be saved?",
+    "gt": {
+      "sop_path": "sops/direct_077.docx",
+      "answer": "Get written approval from the entry supervisor and save it in the shipment record before transfer.",
+      "relevant_chunk_ids": [
+        3
+      ],
+      "evidence": "U.S. Customs SOP | Direct 077\nCross OpCo: Allowed only with written approval from the entry supervisor. Save it in the shipment record before transfer."
+    }
+  },
+  {
+    "id": "primary-04",
+    "route": "primary",
+    "company_name": "Oakridge Supply",
+    "query": "What should Oakridge Supply do under its Section 232 procedure if the supplier or material changes?",
+    "gt": {
+      "sop_path": "sops/direct_078.docx",
+      "answer": "Request a new scope review, collect and submit applicable material declarations to Trade Compliance, and hold filing until the reviewer records a disposition.",
+      "relevant_chunk_ids": [
+        2
+      ],
+      "evidence": "U.S. Customs SOP | Direct 078\nAluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+    }
+  },
+  {
+    "id": "primary-05",
+    "route": "primary",
+    "company_name": "Pinecrest Logistics",
+    "query": "What evidence should Pinecrest Logistics send with a 9801 or 9802 return or repair claim?",
+    "gt": {
+      "sop_path": "sops/direct_079.docx",
+      "answer": "Send the claim for review with outbound shipment evidence and any repair invoice.",
+      "relevant_chunk_ids": [
+        3
+      ],
+      "evidence": "U.S. Customs SOP | Direct 079\n9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice."
+    }
+  },
+  {
+    "id": "primary-06",
+    "route": "primary",
+    "company_name": "Quartzfield Packaging",
+    "query": "Where should Quartzfield Packaging route a PGA-flagged commodity, and what should it retain?",
+    "gt": {
+      "sop_path": "sops/direct_080.docx",
+      "answer": "Route it to the agency desk and retain the screening result with the entry packet.",
+      "relevant_chunk_ids": [
+        3
+      ],
+      "evidence": "U.S. Customs SOP | Direct 080\nPGA: Route flagged commodities to the agency desk. Retain the screening result with the entry packet."
+    }
+  },
+  {
+    "id": "primary-07",
+    "route": "primary",
+    "company_name": "Redfern Foods",
+    "query": "Can you look up DIR-081 and tell me what it must do before filing when the supplier or material changes under its Section 232 procedure?",
+    "gt": {
+      "sop_path": "sops/direct_081.docx",
+      "answer": "Request a new scope review, collect and submit applicable material declarations to Trade Compliance, and hold filing until the reviewer records a disposition.",
+      "relevant_chunk_ids": [
+        2
+      ],
+      "evidence": "U.S. Customs SOP | Direct 081\nAluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+    }
+  },
+  {
+    "id": "secondary-01",
+    "route": "secondary",
+    "company_name": "Marigold Kitchens",
+    "query": "What is the entry desk email for Marigold Kitchens?",
+    "gt": {
+      "sop_path": "sops/east_branch_1.docx",
+      "answer": "east-branch-1@customs-fixtures.example",
+      "relevant_chunk_ids": [
+        4
+      ],
+      "evidence": "East Harbor | Branch 1\nContacts: Entry desk: east-branch-1@customs-fixtures.example.",
+      "first_event": "ask_user"
+    },
+    "address_reply": "1010 Harbor Avenue, East Harbor"
+  },
+  {
+    "id": "secondary-02",
+    "route": "secondary",
+    "company_name": "Frostline Equipment",
+    "query": "Where should Frostline Equipment put missing pre-arrival records?",
+    "gt": {
+      "sop_path": "sops/north_branch_1.docx",
+      "answer": "Put them in the North Branch 1 hold queue.",
+      "relevant_chunk_ids": [
+        3
+      ],
+      "evidence": "North Harbor | Branch 1\nCage prevention: Confirm importer ID, invoice and release status before arrival. Put missing records in the North Branch 1 hold queue.",
+      "first_event": "ask_user"
+    },
+    "address_reply": "1210 Cedar Avenue, North Harbor"
+  },
+  {
+    "id": "secondary-03",
+    "route": "secondary",
+    "company_name": "Copper Finch Hardware",
+    "query": "What is the entry desk email for Copper Finch Hardware?",
+    "gt": {
+      "sop_path": "sops/west_branch_2.docx",
+      "answer": "west-branch-2@customs-fixtures.example",
+      "relevant_chunk_ids": [
+        4
+      ],
+      "evidence": "West Harbor | Branch 2\nContacts: Entry desk: west-branch-2@customs-fixtures.example.",
+      "first_event": "ask_user"
+    },
+    "address_reply": "1130 Maple Avenue, West Harbor"
+  }
+]

@@ -1,0 +1,502 @@
+{
+  "judge_model": "gpt-4.1",
+  "k": 5,
+  "summary": {
+    "total_cases": 10,
+    "completed_cases": 10,
+    "correct_sop_locks": 10,
+    "lock_accuracy": 1.0,
+    "secondary_clarifications_passed": 3,
+    "retrieval_end_to_end_macro": {
+      "hit_at_5": 1,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "f1_at_5": 0.33333333333333337
+    },
+    "retrieval_given_correct_lock_macro": {
+      "hit_at_5": 1,
+      "precision_at_5": 0.2,
+      "recall_at_5": 1.0,
+      "f1_at_5": 0.33333333333333337
+    },
+    "judged_cases": 10,
+    "rubric_means_out_of_10": {
+      "correctness": 10,
+      "completeness": 10,
+      "groundedness": 10,
+      "scope_relevance": 10
+    }
+  },
+  "cases": [
+    {
+      "id": "primary-01",
+      "route": "primary",
+      "lock_ok": true,
+      "expected_sop": "sops/direct_075.docx",
+      "actual_sop": "sops/direct_075.docx",
+      "clarification_ok": null,
+      "answer_event": "final_answer",
+      "retrieval_calls_on_answer_turn": 1,
+      "retrieval_trace_ok": true,
+      "gold_chunk_ids": [
+        2
+      ],
+      "retrieved_chunk_ids": [
+        2,
+        5,
+        7,
+        16,
+        22
+      ],
+      "retrieved_sop": "sops/direct_075.docx",
+      "metrics": {
+        "hit_at_5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.33333333333333337
+      },
+      "reply": "If a required record is missing before arrival, Meadowbrook Equipment should open a HOLD ticket in Entry Exceptions and notify the shift lead, as stated under Cage prevention guidelines.\n\n[Locked to Meadowbrook Equipment]",
+      "judge": {
+        "correctness": {
+          "score": 10,
+          "reason": "The candidate reply correctly states the procedure: open a HOLD ticket in Entry Exceptions and notify the shift lead. This matches the reference answer and the gold excerpt exactly."
+        },
+        "completeness": {
+          "score": 10,
+          "reason": "All material steps required (open a HOLD ticket, notify the shift lead) are included in the answer. Nothing material is omitted."
+        },
+        "groundedness": {
+          "score": 10,
+          "reason": "All information in the answer is directly supported by the retrieved/gold excerpt: 'open a HOLD ticket in Entry Exceptions and notify the shift lead.'"
+        },
+        "scope_relevance": {
+          "score": 10,
+          "reason": "The answer is specific to Meadowbrook Equipment and addresses the precise question with no irrelevant or off-topic information included."
+        }
+      }
+    },
+    {
+      "id": "primary-02",
+      "route": "primary",
+      "lock_ok": true,
+      "expected_sop": "sops/direct_076.docx",
+      "actual_sop": "sops/direct_076.docx",
+      "clarification_ok": null,
+      "answer_event": "final_answer",
+      "retrieval_calls_on_answer_turn": 1,
+      "retrieval_trace_ok": true,
+      "gold_chunk_ids": [
+        2
+      ],
+      "retrieved_chunk_ids": [
+        2,
+        8,
+        14,
+        16,
+        18
+      ],
+      "retrieved_sop": "sops/direct_076.docx",
+      "metrics": {
+        "hit_at_5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.33333333333333337
+      },
+      "reply": "Millstone Textiles should record the country of origin as the manufacturing origin separately from the ship-from country. If there are discrepancies between the country of origin and the ship-from country, these should be escalated according to the procedure.\n\n[Locked to Millstone Textiles]",
+      "judge": {
+        "correctness": {
+          "score": 10,
+          "reason": "The answer accurately states that the country of origin should be recorded as the manufacturing origin, separately from the ship-from country, and that discrepancies should be escalated. This matches the reference answer and gold excerpt."
+        },
+        "completeness": {
+          "score": 10,
+          "reason": "The answer covers both core conditions: to record the manufacturing origin separately and to escalate discrepancies, matching all material requirements in the reference answer and excerpt."
+        },
+        "groundedness": {
+          "score": 10,
+          "reason": "All claims are directly supported by the retrieved excerpt: 'Record manufacturing origin separately from ship-from country. Escalate discrepancies.' No additional unsupported material is present."
+        },
+        "scope_relevance": {
+          "score": 10,
+          "reason": "The answer is directly about Millstone Textiles, fully relevant, and remains limited to the intended company and SOP."
+        }
+      }
+    },
+    {
+      "id": "primary-03",
+      "route": "primary",
+      "lock_ok": true,
+      "expected_sop": "sops/direct_077.docx",
+      "actual_sop": "sops/direct_077.docx",
+      "clarification_ok": null,
+      "answer_event": "final_answer",
+      "retrieval_calls_on_answer_turn": 1,
+      "retrieval_trace_ok": true,
+      "gold_chunk_ids": [
+        3
+      ],
+      "retrieved_chunk_ids": [
+        2,
+        3,
+        15,
+        19,
+        22
+      ],
+      "retrieved_sop": "sops/direct_077.docx",
+      "metrics": {
+        "hit_at_5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.33333333333333337
+      },
+      "reply": "Mossvale Produce needs written approval from the entry supervisor before a cross-OpCo transfer. This approval should be saved in the shipment record before the transfer.\n\n[Locked to Mossvale Produce]",
+      "judge": {
+        "correctness": {
+          "score": 10,
+          "reason": "The candidate reply states that Mossvale Produce needs written approval from the entry supervisor before a cross-OpCo transfer and that it should be saved in the shipment record before the transfer. This matches the reference answer and the gold excerpt exactly."
+        },
+        "completeness": {
+          "score": 10,
+          "reason": "The answer contains all required information: the need for written approval from the entry supervisor, and that it must be saved in the shipment record before the transfer. No material information is missing."
+        },
+        "groundedness": {
+          "score": 10,
+          "reason": "All material claims are fully supported by the gold excerpt: 'Allowed only with written approval from the entry supervisor. Save it in the shipment record before transfer.'"
+        },
+        "scope_relevance": {
+          "score": 10,
+          "reason": "The reply is specific to Mossvale Produce and fully addresses the question with no extraneous information or ambiguity."
+        }
+      }
+    },
+    {
+      "id": "primary-04",
+      "route": "primary",
+      "lock_ok": true,
+      "expected_sop": "sops/direct_078.docx",
+      "actual_sop": "sops/direct_078.docx",
+      "clarification_ok": null,
+      "answer_event": "final_answer",
+      "retrieval_calls_on_answer_turn": 1,
+      "retrieval_trace_ok": true,
+      "gold_chunk_ids": [
+        2
+      ],
+      "retrieved_chunk_ids": [
+        2,
+        7,
+        9,
+        16,
+        19
+      ],
+      "retrieved_sop": "sops/direct_078.docx",
+      "metrics": {
+        "hit_at_5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.33333333333333337
+      },
+      "reply": "Under Oakridge Supply's Section 232 procedure, if the supplier or material changes, a new scope review should be requested. The company should collect applicable material declarations and submit them to Trade Compliance. Filing should be held until the reviewer records a disposition.\n\n[Locked to Oakridge Supply]",
+      "judge": {
+        "correctness": {
+          "score": 10,
+          "reason": "All material factual claims in the candidate reply match the reference answer and gold excerpts. The answer specifies requesting a new scope review, collecting and submitting material declarations to Trade Compliance, and holding filing until a disposition is recorded."
+        },
+        "completeness": {
+          "score": 10,
+          "reason": "The answer covers every step outlined in the reference, with no material conditions omitted."
+        },
+        "groundedness": {
+          "score": 10,
+          "reason": "All the steps described are directly supported by the retrieved gold excerpt from chunk 2."
+        },
+        "scope_relevance": {
+          "score": 10,
+          "reason": "The answer is directly relevant to Oakridge Supply and addresses only the company's Section 232 procedure as required by the question."
+        }
+      }
+    },
+    {
+      "id": "primary-05",
+      "route": "primary",
+      "lock_ok": true,
+      "expected_sop": "sops/direct_079.docx",
+      "actual_sop": "sops/direct_079.docx",
+      "clarification_ok": null,
+      "answer_event": "final_answer",
+      "retrieval_calls_on_answer_turn": 1,
+      "retrieval_trace_ok": true,
+      "gold_chunk_ids": [
+        3
+      ],
+      "retrieved_chunk_ids": [
+        2,
+        3,
+        6,
+        8,
+        22
+      ],
+      "retrieved_sop": "sops/direct_079.docx",
+      "metrics": {
+        "hit_at_5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.33333333333333337
+      },
+      "reply": "Pinecrest Logistics should send return and repair claims for 9801 or 9802 with evidence of the outbound shipment and any repair invoice.\n\n[Locked to Pinecrest Logistics]",
+      "judge": {
+        "correctness": {
+          "score": 10,
+          "reason": "All material factual claims in the candidate answer are correct—it states to send outbound shipment evidence and any repair invoice, which matches both the reference answer and the gold excerpt."
+        },
+        "completeness": {
+          "score": 10,
+          "reason": "The answer covers all required elements: outbound shipment evidence and any repair invoice, just as specified in the reference answer and the gold excerpt."
+        },
+        "groundedness": {
+          "score": 10,
+          "reason": "The claims are directly supported by chunk 3 of the gold excerpts, which explicitly mention sending return and repair claims with outbound shipment evidence and any repair invoice."
+        },
+        "scope_relevance": {
+          "score": 10,
+          "reason": "The answer is precisely relevant to Pinecrest Logistics, refers specifically to the 9801/9802 return or repair claim process, and contains no extraneous or off-topic information."
+        }
+      }
+    },
+    {
+      "id": "primary-06",
+      "route": "primary",
+      "lock_ok": true,
+      "expected_sop": "sops/direct_080.docx",
+      "actual_sop": "sops/direct_080.docx",
+      "clarification_ok": null,
+      "answer_event": "final_answer",
+      "retrieval_calls_on_answer_turn": 1,
+      "retrieval_trace_ok": true,
+      "gold_chunk_ids": [
+        3
+      ],
+      "retrieved_chunk_ids": [
+        2,
+        3,
+        11,
+        14,
+        15
+      ],
+      "retrieved_sop": "sops/direct_080.docx",
+      "metrics": {
+        "hit_at_5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.33333333333333337
+      },
+      "reply": "Quartzfield Packaging should route a PGA-flagged commodity to the agency desk and retain the screening result with the entry packet.\n\n[Locked to Quartzfield Packaging]",
+      "judge": {
+        "correctness": {
+          "score": 10,
+          "reason": "The candidate answer correctly states that PGA-flagged commodities should be routed to the agency desk and that the screening result should be retained with the entry packet. These are the material points reflected in the reference answer and the relevant gold excerpt."
+        },
+        "completeness": {
+          "score": 10,
+          "reason": "The answer covers both required actions: routing the commodity to the agency desk and retaining the screening result with the entry packet. No material detail is missing."
+        },
+        "groundedness": {
+          "score": 10,
+          "reason": "All factual claims are directly supported by gold excerpt 3: 'PGA: Route flagged commodities to the agency desk. Retain the screening result with the entry packet.'"
+        },
+        "scope_relevance": {
+          "score": 10,
+          "reason": "The answer is specific to Quartzfield Packaging and directly answers the question without irrelevant information or scope errors."
+        }
+      }
+    },
+    {
+      "id": "primary-07",
+      "route": "primary",
+      "lock_ok": true,
+      "expected_sop": "sops/direct_081.docx",
+      "actual_sop": "sops/direct_081.docx",
+      "clarification_ok": null,
+      "answer_event": "final_answer",
+      "retrieval_calls_on_answer_turn": 1,
+      "retrieval_trace_ok": true,
+      "gold_chunk_ids": [
+        2
+      ],
+      "retrieved_chunk_ids": [
+        2,
+        4,
+        15,
+        16,
+        23
+      ],
+      "retrieved_sop": "sops/direct_081.docx",
+      "metrics": {
+        "hit_at_5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.33333333333333337
+      },
+      "reply": "Under the Section 232 procedure, before filing when the supplier or material changes, it must request a new scope review, collect applicable material declarations, submit them to Trade Compliance, and hold filing until the reviewer records a disposition.\n\n[Locked to Redfern Foods]",
+      "judge": {
+        "correctness": {
+          "score": 10,
+          "reason": "All factual claims in the candidate answer are correct: it states to request a new scope review, collect material declarations, submit them to Trade Compliance, and hold filing until the reviewer records a disposition—all matching the reference answer and excerpt."
+        },
+        "completeness": {
+          "score": 10,
+          "reason": "No material information is missing. The answer covers all required procedural steps as specified in the reference: scope review, collection and submission of declarations, and holding filing."
+        },
+        "groundedness": {
+          "score": 10,
+          "reason": "Every step outlined is directly supported by the retrieved excerpt (chunk 2) from the SOP. No claims extend beyond the cited text."
+        },
+        "scope_relevance": {
+          "score": 10,
+          "reason": "The answer is directly relevant to Redfern Foods and focused solely on DIR-081's Section 232 procedure for supplier or material changes. There is no extraneous information or off-topic content."
+        }
+      }
+    },
+    {
+      "id": "secondary-01",
+      "route": "secondary",
+      "lock_ok": true,
+      "expected_sop": "sops/east_branch_1.docx",
+      "actual_sop": "sops/east_branch_1.docx",
+      "clarification_ok": true,
+      "answer_event": "final_answer",
+      "retrieval_calls_on_answer_turn": 1,
+      "retrieval_trace_ok": true,
+      "gold_chunk_ids": [
+        4
+      ],
+      "retrieved_chunk_ids": [
+        4,
+        9,
+        16,
+        19,
+        26
+      ],
+      "retrieved_sop": "sops/east_branch_1.docx",
+      "metrics": {
+        "hit_at_5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.33333333333333337
+      },
+      "reply": "The entry desk email for East Harbor | Branch 1 is east-branch-1@customs-fixtures.example.\n\n[Locked to Marigold Kitchens]",
+      "judge": {
+        "correctness": {
+          "score": 10,
+          "reason": "The candidate reply gives the correct email address for the entry desk at East Harbor Branch 1, which matches both the reference answer and the gold excerpt."
+        },
+        "completeness": {
+          "score": 10,
+          "reason": "The reply fully answers the question without omitting any material information—the precise, single requested email address is provided."
+        },
+        "groundedness": {
+          "score": 10,
+          "reason": "All information in the reply is directly supported by the retrieved excerpt (chunk 4), which matches the gold excerpt exactly. There are no unsupported claims."
+        },
+        "scope_relevance": {
+          "score": 10,
+          "reason": "The answer is entirely focused on Marigold Kitchens at the specified site. There is no extraneous or ambiguous information."
+        }
+      }
+    },
+    {
+      "id": "secondary-02",
+      "route": "secondary",
+      "lock_ok": true,
+      "expected_sop": "sops/north_branch_1.docx",
+      "actual_sop": "sops/north_branch_1.docx",
+      "clarification_ok": true,
+      "answer_event": "final_answer",
+      "retrieval_calls_on_answer_turn": 1,
+      "retrieval_trace_ok": true,
+      "gold_chunk_ids": [
+        3
+      ],
+      "retrieved_chunk_ids": [
+        3,
+        13,
+        22,
+        25,
+        26
+      ],
+      "retrieved_sop": "sops/north_branch_1.docx",
+      "metrics": {
+        "hit_at_5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.33333333333333337
+      },
+      "reply": "Frostline Equipment should put missing pre-arrival records in the North Branch 1 hold queue.\n\n[Locked to Frostline Equipment]",
+      "judge": {
+        "correctness": {
+          "score": 10,
+          "reason": "The answer correctly states that missing pre-arrival records should be put in the North Branch 1 hold queue, which matches the reference answer and is directly supported by the gold excerpt."
+        },
+        "completeness": {
+          "score": 10,
+          "reason": "The answer fully covers the required action for missing pre-arrival records and does not omit any material detail specified in the reference answer or the gold excerpt."
+        },
+        "groundedness": {
+          "score": 10,
+          "reason": "The claim is directly supported by the retrieved excerpt, particularly chunk_no 3, ensuring full grounding."
+        },
+        "scope_relevance": {
+          "score": 10,
+          "reason": "The response is relevant to Frostline Equipment and the specified site (1210 Cedar Avenue, North Harbor), and does not include any off-topic information."
+        }
+      }
+    },
+    {
+      "id": "secondary-03",
+      "route": "secondary",
+      "lock_ok": true,
+      "expected_sop": "sops/west_branch_2.docx",
+      "actual_sop": "sops/west_branch_2.docx",
+      "clarification_ok": true,
+      "answer_event": "final_answer",
+      "retrieval_calls_on_answer_turn": 1,
+      "retrieval_trace_ok": true,
+      "gold_chunk_ids": [
+        4
+      ],
+      "retrieved_chunk_ids": [
+        3,
+        4,
+        9,
+        19,
+        26
+      ],
+      "retrieved_sop": "sops/west_branch_2.docx",
+      "metrics": {
+        "hit_at_5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.33333333333333337
+      },
+      "reply": "The entry desk email for West Harbor Branch 2 is west-branch-2@customs-fixtures.example.\n\n[Locked to Copper Finch Hardware]",
+      "judge": {
+        "correctness": {
+          "score": 10,
+          "reason": "The candidate reply correctly states the entry desk email as west-branch-2@customs-fixtures.example, which matches the reference answer and is supported by the gold excerpt."
+        },
+        "completeness": {
+          "score": 10,
+          "reason": "All requested information is present: the email address for the entry desk for Copper Finch Hardware at 1130 Maple Avenue, West Harbor is correctly provided."
+        },
+        "groundedness": {
+          "score": 10,
+          "reason": "The answer is directly supported by retrieved excerpt chunk_no 4, which explicitly lists the required email address for the entry desk."
+        },
+        "scope_relevance": {
+          "score": 10,
+          "reason": "The answer is specific to the company (Copper Finch Hardware) and the site (1130 Maple Avenue, West Harbor). There is no off-topic or irrelevant information."
+        }
+      }
+    }
+  ]
+}

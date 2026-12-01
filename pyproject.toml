@@ -1,12 +1,33 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "docsearch"
 version = "0.1.0"
-description = "Add your description here"
+description = "Local SOP search and chat application"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "fastapi>=0.136.3",
-    "openai>=2.38.0",
-    "pydantic-ai>=1.102.0",
-    "uvicorn>=0.48.0",
+    "fastapi",
+    "numpy==2.4.6",
+    "openai",
+    "openpyxl",
+    "pandas>=3.1.2",
+    "pydantic>=2",
+    "pydantic-ai-slim[openai]>=2.77.0",
+    "python-docx",
+    "python-dotenv",
+    "pyyaml>=6.0.4",
+    "uvicorn",
 ]
+
+[dependency-groups]
+eval = ["httpx"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app", "app.*"]
+
+[tool.setuptools.package-data]
+app = ["static/**/*"]

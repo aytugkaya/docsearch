@@ -1,0 +1,501 @@
+sop_path,chunk_no,text
+sops/direct_075.docx,1,"U.S. Customs SOP | Direct 075
+Synthetic evaluation fixture — training data only, not customs filing guidance."
+sops/direct_075.docx,2,"U.S. Customs SOP | Direct 075
+Cage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Entry Exceptions and notify the shift lead."
+sops/direct_075.docx,3,"U.S. Customs SOP | Direct 075
+Civil aircraft procedures: Claim only after Trade Compliance approves eligibility in writing. Save the approval in the broker handoff packet."
+sops/direct_075.docx,4,"U.S. Customs SOP | Direct 075
+Customs bonds: Confirm bond coverage in the importer profile and refer gaps to the bond desk."
+sops/direct_075.docx,5,"U.S. Customs SOP | Direct 075
+Country of origin: Record manufacturing origin separately from ship-from country. Escalate discrepancies."
+sops/direct_075.docx,6,"U.S. Customs SOP | Direct 075
+Tariff-rate quotas: Send quota-sensitive lines to the quota desk and retain its disposition."
+sops/direct_075.docx,7,"U.S. Customs SOP | Direct 075
+9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice."
+sops/direct_075.docx,8,"U.S. Customs SOP | Direct 075
+AD/CVD: Escalate uncertain scope before filing. Record the approval in the shipment record."
+sops/direct_075.docx,9,"U.S. Customs SOP | Direct 075
+Invoice and packing list: Compare quantities, weights, and carton counts. Resolve discrepancies before release."
+sops/direct_075.docx,10,"U.S. Customs SOP | Direct 075
+Origin marking: Check label photos against the item record. Hold discrepancies for Trade Compliance."
+sops/direct_075.docx,11,"U.S. Customs SOP | Direct 075
+Customs valuation: Reconcile invoice value, currency, and quantity before handing off the entry."
+sops/direct_075.docx,12,"U.S. Customs SOP | Direct 075
+Customs holds and exams: Keep the shipment on hold until the release desk records clearance."
+sops/direct_075.docx,13,"U.S. Customs SOP | Direct 075
+Classification: Use the approved item master. Send new or changed items to Classification with a product description."
+sops/direct_075.docx,14,"U.S. Customs SOP | Direct 075
+Post-summary corrections and protests: Route discrepancies to the post-entry desk and retain the case reference."
+sops/direct_075.docx,15,"U.S. Customs SOP | Direct 075
+Cross OpCo: Allowed only with written approval from the shift lead. Save it in the broker handoff packet before transfer."
+sops/direct_075.docx,16,"U.S. Customs SOP | Direct 075
+Temporary importation under bond: Record the export deadline and retain proof of disposition."
+sops/direct_075.docx,17,"U.S. Customs SOP | Direct 075
+Section 301: Check the approved duty matrix. Send unclear coverage or exclusion questions to Trade Compliance."
+sops/direct_075.docx,18,"U.S. Customs SOP | Direct 075
+Grouping: Yes. Group only lines with the same importer, classification, origin, and duty treatment."
+sops/direct_075.docx,19,"U.S. Customs SOP | Direct 075
+Valuation adjustments: Flag assists, royalties, and packing costs on the valuation review worksheet."
+sops/direct_075.docx,20,"U.S. Customs SOP | Direct 075
+USMCA: Route preference requests to Trade Compliance. Record the approval and retain the origin certification before filing."
+sops/direct_075.docx,21,"U.S. Customs SOP | Direct 075
+PGA: Route flagged commodities to the agency desk. Retain the screening result with the entry packet."
+sops/direct_075.docx,22,"U.S. Customs SOP | Direct 075
+Foreign-trade zones: Record the admission reference and confirm inventory status before withdrawal."
+sops/direct_075.docx,23,"U.S. Customs SOP | Direct 075
+Contacts: Entry desk: entry-075@customs-fixtures.example. Trade Compliance: trade-075@customs-fixtures.example. After-hours: ext. 4175."
+sops/direct_075.docx,24,"U.S. Customs SOP | Direct 075
+Entry summary and duty payment: Reconcile the duty estimate to the approved summary before closing the entry."
+sops/direct_075.docx,25,"U.S. Customs SOP | Direct 075
+Aluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the product description and material declaration disagree. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+sops/direct_076.docx,1,"U.S. Customs SOP | Direct 076
+Synthetic evaluation fixture — training data only, not customs filing guidance."
+sops/direct_076.docx,2,"U.S. Customs SOP | Direct 076
+Country of origin: Record manufacturing origin separately from ship-from country. Escalate discrepancies."
+sops/direct_076.docx,3,"U.S. Customs SOP | Direct 076
+Classification: Use the approved item master. Send new or changed items to Classification with a product description."
+sops/direct_076.docx,4,"U.S. Customs SOP | Direct 076
+Valuation adjustments: Flag assists, royalties, and packing costs on the valuation review worksheet."
+sops/direct_076.docx,5,"U.S. Customs SOP | Direct 076
+Customs bonds: Confirm bond coverage in the importer profile and refer gaps to the bond desk."
+sops/direct_076.docx,6,"U.S. Customs SOP | Direct 076
+9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice."
+sops/direct_076.docx,7,"U.S. Customs SOP | Direct 076
+Cross OpCo: Not allowed. Do not transfer an entry to another operating company."
+sops/direct_076.docx,8,"U.S. Customs SOP | Direct 076
+Duty drawback: Link import and export records by item and lot for review."
+sops/direct_076.docx,9,"U.S. Customs SOP | Direct 076
+Tariff-rate quotas: Send quota-sensitive lines to the quota desk and retain its disposition."
+sops/direct_076.docx,10,"U.S. Customs SOP | Direct 076
+Customs valuation: Reconcile invoice value, currency, and quantity before handing off the entry."
+sops/direct_076.docx,11,"U.S. Customs SOP | Direct 076
+Contacts: Entry desk: entry-076@customs-fixtures.example. Trade Compliance: trade-076@customs-fixtures.example. After-hours: ext. 4176."
+sops/direct_076.docx,12,"U.S. Customs SOP | Direct 076
+Temporary importation under bond: Record the export deadline and retain proof of disposition."
+sops/direct_076.docx,13,"U.S. Customs SOP | Direct 076
+Customs holds and exams: Keep the shipment on hold until the release desk records clearance."
+sops/direct_076.docx,14,"U.S. Customs SOP | Direct 076
+Importer of record: Verify the importer profile and broker authorization before transmission."
+sops/direct_076.docx,15,"U.S. Customs SOP | Direct 076
+Cage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Entry Exceptions and notify the entry supervisor."
+sops/direct_076.docx,16,"U.S. Customs SOP | Direct 076
+USMCA: Route preference requests to Trade Compliance. Record the approval and retain the origin certification before filing."
+sops/direct_076.docx,17,"U.S. Customs SOP | Direct 076
+Grouping: No. Process invoice lines separately."
+sops/direct_076.docx,18,"U.S. Customs SOP | Direct 076
+Invoice and packing list: Compare quantities, weights, and carton counts. Resolve discrepancies before release."
+sops/direct_076.docx,19,"U.S. Customs SOP | Direct 076
+Aluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+sops/direct_076.docx,20,"U.S. Customs SOP | Direct 076
+Post-summary corrections and protests: Route discrepancies to the post-entry desk and retain the case reference."
+sops/direct_076.docx,21,"U.S. Customs SOP | Direct 076
+ACE entry and cargo release: Save the accepted filing and release message to the entry record."
+sops/direct_076.docx,22,"U.S. Customs SOP | Direct 076
+Foreign-trade zones: Record the admission reference and confirm inventory status before withdrawal."
+sops/direct_076.docx,23,"U.S. Customs SOP | Direct 076
+Civil aircraft procedures: Do not claim civil aircraft tariff treatment. Refer potential exceptions to Trade Compliance."
+sops/direct_076.docx,24,"U.S. Customs SOP | Direct 076
+Recordkeeping: Archive the final entry package, approvals, and exception notes together."
+sops/direct_076.docx,25,"U.S. Customs SOP | Direct 076
+PGA: Route flagged commodities to the agency desk. Retain the screening result with the entry packet."
+sops/direct_076.docx,26,"U.S. Customs SOP | Direct 076
+Related-party transactions: Capture the related-party flag and route the entry to the valuation desk."
+sops/direct_076.docx,27,"U.S. Customs SOP | Direct 076
+Entry summary and duty payment: Reconcile the duty estimate to the approved summary before closing the entry."
+sops/direct_077.docx,1,"U.S. Customs SOP | Direct 077
+Synthetic evaluation fixture — training data only, not customs filing guidance."
+sops/direct_077.docx,2,"U.S. Customs SOP | Direct 077
+Recordkeeping: Archive the final entry package, approvals, and exception notes together."
+sops/direct_077.docx,3,"U.S. Customs SOP | Direct 077
+Cross OpCo: Allowed only with written approval from the entry supervisor. Save it in the shipment record before transfer."
+sops/direct_077.docx,4,"U.S. Customs SOP | Direct 077
+Cage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Intake Review and notify the entry supervisor."
+sops/direct_077.docx,5,"U.S. Customs SOP | Direct 077
+Contacts: Entry desk: entry-077@customs-fixtures.example. Trade Compliance: trade-077@customs-fixtures.example. After-hours: ext. 4177."
+sops/direct_077.docx,6,"U.S. Customs SOP | Direct 077
+Origin marking: Check label photos against the item record. Hold discrepancies for Trade Compliance."
+sops/direct_077.docx,7,"U.S. Customs SOP | Direct 077
+Tariff-rate quotas: Send quota-sensitive lines to the quota desk and retain its disposition."
+sops/direct_077.docx,8,"U.S. Customs SOP | Direct 077
+Section 301: Check the approved duty matrix. Send unclear coverage or exclusion questions to Trade Compliance."
+sops/direct_077.docx,9,"U.S. Customs SOP | Direct 077
+Post-summary corrections and protests: Route discrepancies to the post-entry desk and retain the case reference."
+sops/direct_077.docx,10,"U.S. Customs SOP | Direct 077
+Entry summary and duty payment: Reconcile the duty estimate to the approved summary before closing the entry."
+sops/direct_077.docx,11,"U.S. Customs SOP | Direct 077
+Aluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supporting material declaration is missing. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+sops/direct_077.docx,12,"U.S. Customs SOP | Direct 077
+PGA: Route flagged commodities to the agency desk. Retain the screening result with the entry packet."
+sops/direct_077.docx,13,"U.S. Customs SOP | Direct 077
+Grouping: No. Process invoice lines separately."
+sops/direct_077.docx,14,"U.S. Customs SOP | Direct 077
+Invoice and packing list: Compare quantities, weights, and carton counts. Resolve discrepancies before release."
+sops/direct_077.docx,15,"U.S. Customs SOP | Direct 077
+Related-party transactions: Capture the related-party flag and route the entry to the valuation desk."
+sops/direct_077.docx,16,"U.S. Customs SOP | Direct 077
+9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice."
+sops/direct_077.docx,17,"U.S. Customs SOP | Direct 077
+Civil aircraft procedures: Do not claim civil aircraft tariff treatment. Refer potential exceptions to Trade Compliance."
+sops/direct_077.docx,18,"U.S. Customs SOP | Direct 077
+Customs bonds: Confirm bond coverage in the importer profile and refer gaps to the bond desk."
+sops/direct_077.docx,19,"U.S. Customs SOP | Direct 077
+Valuation adjustments: Flag assists, royalties, and packing costs on the valuation review worksheet."
+sops/direct_077.docx,20,"U.S. Customs SOP | Direct 077
+Customs valuation: Reconcile invoice value, currency, and quantity before handing off the entry."
+sops/direct_077.docx,21,"U.S. Customs SOP | Direct 077
+Importer Security Filing: Refer ocean shipments to the ISF queue and retain the filing acknowledgement."
+sops/direct_077.docx,22,"U.S. Customs SOP | Direct 077
+USMCA: Route preference requests to Trade Compliance. Record the approval and retain the origin certification before filing."
+sops/direct_077.docx,23,"U.S. Customs SOP | Direct 077
+Country of origin: Record manufacturing origin separately from ship-from country. Escalate discrepancies."
+sops/direct_077.docx,24,"U.S. Customs SOP | Direct 077
+Customs holds and exams: Keep the shipment on hold until the release desk records clearance."
+sops/direct_078.docx,1,"U.S. Customs SOP | Direct 078
+Synthetic evaluation fixture — training data only, not customs filing guidance."
+sops/direct_078.docx,2,"U.S. Customs SOP | Direct 078
+Aluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+sops/direct_078.docx,3,"U.S. Customs SOP | Direct 078
+Customs holds and exams: Keep the shipment on hold until the release desk records clearance."
+sops/direct_078.docx,4,"U.S. Customs SOP | Direct 078
+Importer of record: Verify the importer profile and broker authorization before transmission."
+sops/direct_078.docx,5,"U.S. Customs SOP | Direct 078
+Contacts: Entry desk: entry-078@customs-fixtures.example. Trade Compliance: trade-078@customs-fixtures.example. After-hours: ext. 4178."
+sops/direct_078.docx,6,"U.S. Customs SOP | Direct 078
+Recordkeeping: Archive the final entry package, approvals, and exception notes together."
+sops/direct_078.docx,7,"U.S. Customs SOP | Direct 078
+Section 301: Check the approved duty matrix. Send unclear coverage or exclusion questions to Trade Compliance."
+sops/direct_078.docx,8,"U.S. Customs SOP | Direct 078
+Entry summary and duty payment: Reconcile the duty estimate to the approved summary before closing the entry."
+sops/direct_078.docx,9,"U.S. Customs SOP | Direct 078
+AD/CVD: Escalate uncertain scope before filing. Record the approval in the shipment record."
+sops/direct_078.docx,10,"U.S. Customs SOP | Direct 078
+Customs valuation: Reconcile invoice value, currency, and quantity before handing off the entry."
+sops/direct_078.docx,11,"U.S. Customs SOP | Direct 078
+Foreign-trade zones: Record the admission reference and confirm inventory status before withdrawal."
+sops/direct_078.docx,12,"U.S. Customs SOP | Direct 078
+Grouping: Yes. Group only lines with the same importer, classification, origin, and duty treatment."
+sops/direct_078.docx,13,"U.S. Customs SOP | Direct 078
+Temporary importation under bond: Record the export deadline and retain proof of disposition."
+sops/direct_078.docx,14,"U.S. Customs SOP | Direct 078
+ACE entry and cargo release: Save the accepted filing and release message to the entry record."
+sops/direct_078.docx,15,"U.S. Customs SOP | Direct 078
+Civil aircraft procedures: Claim only after Trade Compliance approves eligibility in writing. Save the approval in the broker handoff packet."
+sops/direct_078.docx,16,"U.S. Customs SOP | Direct 078
+Importer Security Filing: Refer ocean shipments to the ISF queue and retain the filing acknowledgement."
+sops/direct_078.docx,17,"U.S. Customs SOP | Direct 078
+9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice."
+sops/direct_078.docx,18,"U.S. Customs SOP | Direct 078
+Country of origin: Record manufacturing origin separately from ship-from country. Escalate discrepancies."
+sops/direct_078.docx,19,"U.S. Customs SOP | Direct 078
+Cage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Release Review and notify the Trade Compliance lead."
+sops/direct_078.docx,20,"U.S. Customs SOP | Direct 078
+Valuation adjustments: Flag assists, royalties, and packing costs on the valuation review worksheet."
+sops/direct_078.docx,21,"U.S. Customs SOP | Direct 078
+Cross OpCo: Allowed only between operating companies listed on the approved routing sheet. Otherwise, do not transfer."
+sops/direct_078.docx,22,"U.S. Customs SOP | Direct 078
+USMCA: Route preference requests to Trade Compliance. Record the approval and retain the origin certification before filing."
+sops/direct_078.docx,23,"U.S. Customs SOP | Direct 078
+Origin marking: Check label photos against the item record. Hold discrepancies for Trade Compliance."
+sops/direct_079.docx,1,"U.S. Customs SOP | Direct 079
+Synthetic evaluation fixture — training data only, not customs filing guidance."
+sops/direct_079.docx,2,"U.S. Customs SOP | Direct 079
+Valuation adjustments: Flag assists, royalties, and packing costs on the valuation review worksheet."
+sops/direct_079.docx,3,"U.S. Customs SOP | Direct 079
+9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice."
+sops/direct_079.docx,4,"U.S. Customs SOP | Direct 079
+Foreign-trade zones: Record the admission reference and confirm inventory status before withdrawal."
+sops/direct_079.docx,5,"U.S. Customs SOP | Direct 079
+Cross OpCo: Allowed only between operating companies listed on the approved routing sheet. Otherwise, do not transfer."
+sops/direct_079.docx,6,"U.S. Customs SOP | Direct 079
+Recordkeeping: Archive the final entry package, approvals, and exception notes together."
+sops/direct_079.docx,7,"U.S. Customs SOP | Direct 079
+Grouping: No. Process invoice lines separately."
+sops/direct_079.docx,8,"U.S. Customs SOP | Direct 079
+Post-summary corrections and protests: Route discrepancies to the post-entry desk and retain the case reference."
+sops/direct_079.docx,9,"U.S. Customs SOP | Direct 079
+Civil aircraft procedures: Do not claim civil aircraft tariff treatment. Refer potential exceptions to Trade Compliance."
+sops/direct_079.docx,10,"U.S. Customs SOP | Direct 079
+Entry summary and duty payment: Reconcile the duty estimate to the approved summary before closing the entry."
+sops/direct_079.docx,11,"U.S. Customs SOP | Direct 079
+Related-party transactions: Capture the related-party flag and route the entry to the valuation desk."
+sops/direct_079.docx,12,"U.S. Customs SOP | Direct 079
+Cage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Intake Review and notify the shift lead."
+sops/direct_079.docx,13,"U.S. Customs SOP | Direct 079
+Contacts: Entry desk: entry-079@customs-fixtures.example. Trade Compliance: trade-079@customs-fixtures.example. After-hours: ext. 4179."
+sops/direct_079.docx,14,"U.S. Customs SOP | Direct 079
+Temporary importation under bond: Record the export deadline and retain proof of disposition."
+sops/direct_079.docx,15,"U.S. Customs SOP | Direct 079
+Aluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the product description and material declaration disagree. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+sops/direct_079.docx,16,"U.S. Customs SOP | Direct 079
+Importer of record: Verify the importer profile and broker authorization before transmission."
+sops/direct_079.docx,17,"U.S. Customs SOP | Direct 079
+Customs valuation: Reconcile invoice value, currency, and quantity before handing off the entry."
+sops/direct_079.docx,18,"U.S. Customs SOP | Direct 079
+Duty drawback: Link import and export records by item and lot for review."
+sops/direct_079.docx,19,"U.S. Customs SOP | Direct 079
+Importer Security Filing: Refer ocean shipments to the ISF queue and retain the filing acknowledgement."
+sops/direct_079.docx,20,"U.S. Customs SOP | Direct 079
+PGA: Route flagged commodities to the agency desk. Retain the screening result with the entry packet."
+sops/direct_079.docx,21,"U.S. Customs SOP | Direct 079
+USMCA: Route preference requests to Trade Compliance. Record the approval and retain the origin certification before filing."
+sops/direct_079.docx,22,"U.S. Customs SOP | Direct 079
+Origin marking: Check label photos against the item record. Hold discrepancies for Trade Compliance."
+sops/direct_079.docx,23,"U.S. Customs SOP | Direct 079
+Tariff-rate quotas: Send quota-sensitive lines to the quota desk and retain its disposition."
+sops/direct_080.docx,1,"U.S. Customs SOP | Direct 080
+Synthetic evaluation fixture — training data only, not customs filing guidance."
+sops/direct_080.docx,2,"U.S. Customs SOP | Direct 080
+Valuation adjustments: Flag assists, royalties, and packing costs on the valuation review worksheet."
+sops/direct_080.docx,3,"U.S. Customs SOP | Direct 080
+PGA: Route flagged commodities to the agency desk. Retain the screening result with the entry packet."
+sops/direct_080.docx,4,"U.S. Customs SOP | Direct 080
+Temporary importation under bond: Record the export deadline and retain proof of disposition."
+sops/direct_080.docx,5,"U.S. Customs SOP | Direct 080
+Civil aircraft procedures: Claim only after Trade Compliance approves eligibility in writing. Save the approval in the shipment record."
+sops/direct_080.docx,6,"U.S. Customs SOP | Direct 080
+Cage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Entry Exceptions and notify the shift lead."
+sops/direct_080.docx,7,"U.S. Customs SOP | Direct 080
+ACE entry and cargo release: Save the accepted filing and release message to the entry record."
+sops/direct_080.docx,8,"U.S. Customs SOP | Direct 080
+Cross OpCo: Not allowed. Do not transfer an entry to another operating company."
+sops/direct_080.docx,9,"U.S. Customs SOP | Direct 080
+Post-summary corrections and protests: Route discrepancies to the post-entry desk and retain the case reference."
+sops/direct_080.docx,10,"U.S. Customs SOP | Direct 080
+Grouping: No. Process invoice lines separately."
+sops/direct_080.docx,11,"U.S. Customs SOP | Direct 080
+USMCA: Route preference requests to Trade Compliance. Record the approval and retain the origin certification before filing."
+sops/direct_080.docx,12,"U.S. Customs SOP | Direct 080
+Customs holds and exams: Keep the shipment on hold until the release desk records clearance."
+sops/direct_080.docx,13,"U.S. Customs SOP | Direct 080
+Entry summary and duty payment: Reconcile the duty estimate to the approved summary before closing the entry."
+sops/direct_080.docx,14,"U.S. Customs SOP | Direct 080
+Tariff-rate quotas: Send quota-sensitive lines to the quota desk and retain its disposition."
+sops/direct_080.docx,15,"U.S. Customs SOP | Direct 080
+Recordkeeping: Archive the final entry package, approvals, and exception notes together."
+sops/direct_080.docx,16,"U.S. Customs SOP | Direct 080
+Importer of record: Verify the importer profile and broker authorization before transmission."
+sops/direct_080.docx,17,"U.S. Customs SOP | Direct 080
+Related-party transactions: Capture the related-party flag and route the entry to the valuation desk."
+sops/direct_080.docx,18,"U.S. Customs SOP | Direct 080
+Customs bonds: Confirm bond coverage in the importer profile and refer gaps to the bond desk."
+sops/direct_080.docx,19,"U.S. Customs SOP | Direct 080
+9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice."
+sops/direct_080.docx,20,"U.S. Customs SOP | Direct 080
+Contacts: Entry desk: entry-080@customs-fixtures.example. Trade Compliance: trade-080@customs-fixtures.example. After-hours: ext. 4180."
+sops/direct_080.docx,21,"U.S. Customs SOP | Direct 080
+Section 301: Check the approved duty matrix. Send unclear coverage or exclusion questions to Trade Compliance."
+sops/direct_080.docx,22,"U.S. Customs SOP | Direct 080
+Country of origin: Record manufacturing origin separately from ship-from country. Escalate discrepancies."
+sops/direct_080.docx,23,"U.S. Customs SOP | Direct 080
+Duty drawback: Link import and export records by item and lot for review."
+sops/direct_080.docx,24,"U.S. Customs SOP | Direct 080
+Aluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+sops/direct_080.docx,25,"U.S. Customs SOP | Direct 080
+Classification: Use the approved item master. Send new or changed items to Classification with a product description."
+sops/direct_081.docx,1,"U.S. Customs SOP | Direct 081
+Synthetic evaluation fixture — training data only, not customs filing guidance."
+sops/direct_081.docx,2,"U.S. Customs SOP | Direct 081
+Aluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+sops/direct_081.docx,3,"U.S. Customs SOP | Direct 081
+Classification: Use the approved item master. Send new or changed items to Classification with a product description."
+sops/direct_081.docx,4,"U.S. Customs SOP | Direct 081
+Cage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Document Control and notify the shift lead."
+sops/direct_081.docx,5,"U.S. Customs SOP | Direct 081
+Duty drawback: Link import and export records by item and lot for review."
+sops/direct_081.docx,6,"U.S. Customs SOP | Direct 081
+Post-summary corrections and protests: Route discrepancies to the post-entry desk and retain the case reference."
+sops/direct_081.docx,7,"U.S. Customs SOP | Direct 081
+PGA: Route flagged commodities to the agency desk. Retain the screening result with the entry packet."
+sops/direct_081.docx,8,"U.S. Customs SOP | Direct 081
+Cross OpCo: Not allowed. Do not transfer an entry to another operating company."
+sops/direct_081.docx,9,"U.S. Customs SOP | Direct 081
+9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice."
+sops/direct_081.docx,10,"U.S. Customs SOP | Direct 081
+Tariff-rate quotas: Send quota-sensitive lines to the quota desk and retain its disposition."
+sops/direct_081.docx,11,"U.S. Customs SOP | Direct 081
+Contacts: Entry desk: entry-081@customs-fixtures.example. Trade Compliance: trade-081@customs-fixtures.example. After-hours: ext. 4181."
+sops/direct_081.docx,12,"U.S. Customs SOP | Direct 081
+Valuation adjustments: Flag assists, royalties, and packing costs on the valuation review worksheet."
+sops/direct_081.docx,13,"U.S. Customs SOP | Direct 081
+Customs holds and exams: Keep the shipment on hold until the release desk records clearance."
+sops/direct_081.docx,14,"U.S. Customs SOP | Direct 081
+Recordkeeping: Archive the final entry package, approvals, and exception notes together."
+sops/direct_081.docx,15,"U.S. Customs SOP | Direct 081
+Importer Security Filing: Refer ocean shipments to the ISF queue and retain the filing acknowledgement."
+sops/direct_081.docx,16,"U.S. Customs SOP | Direct 081
+Importer of record: Verify the importer profile and broker authorization before transmission."
+sops/direct_081.docx,17,"U.S. Customs SOP | Direct 081
+Related-party transactions: Capture the related-party flag and route the entry to the valuation desk."
+sops/direct_081.docx,18,"U.S. Customs SOP | Direct 081
+ACE entry and cargo release: Save the accepted filing and release message to the entry record."
+sops/direct_081.docx,19,"U.S. Customs SOP | Direct 081
+Origin marking: Check label photos against the item record. Hold discrepancies for Trade Compliance."
+sops/direct_081.docx,20,"U.S. Customs SOP | Direct 081
+Grouping: Yes, but never group lines from different commercial invoices."
+sops/direct_081.docx,21,"U.S. Customs SOP | Direct 081
+Foreign-trade zones: Record the admission reference and confirm inventory status before withdrawal."
+sops/direct_081.docx,22,"U.S. Customs SOP | Direct 081
+Civil aircraft procedures: Do not claim civil aircraft tariff treatment. Refer potential exceptions to Trade Compliance."
+sops/direct_081.docx,23,"U.S. Customs SOP | Direct 081
+USMCA: Route preference requests to Trade Compliance. Record the approval and retain the origin certification before filing."
+sops/direct_081.docx,24,"U.S. Customs SOP | Direct 081
+Customs bonds: Confirm bond coverage in the importer profile and refer gaps to the bond desk."
+sops/direct_081.docx,25,"U.S. Customs SOP | Direct 081
+Temporary importation under bond: Record the export deadline and retain proof of disposition."
+sops/east_branch_1.docx,1,"East Harbor | Branch 1
+Synthetic U.S. customs SOP fixture. Not for production filings."
+sops/east_branch_1.docx,2,"East Harbor | Branch 1
+Applies to the 26 address rows linked to this branch SOP in second_index_east.xlsx."
+sops/east_branch_1.docx,3,"East Harbor | Branch 1
+Cage prevention: Confirm importer ID, invoice and release status before arrival. Put missing records in the East Branch 1 hold queue."
+sops/east_branch_1.docx,4,"East Harbor | Branch 1
+Contacts: Entry desk: east-branch-1@customs-fixtures.example."
+sops/east_branch_1.docx,5,"East Harbor | Branch 1
+Aluminum and steel — Section 232: For this simulated workflow, send material declarations to Trade Compliance and hold filing until disposition is recorded."
+sops/east_branch_1.docx,6,"East Harbor | Branch 1
+Civil aircraft procedures: Do not claim civil aircraft treatment."
+sops/east_branch_1.docx,7,"East Harbor | Branch 1
+Cross OpCo: Allowed only with written approval from the entry supervisor before transfer."
+sops/east_branch_1.docx,8,"East Harbor | Branch 1
+Grouping: Yes, only for lines sharing importer, classification, origin and duty treatment."
+sops/east_branch_1.docx,9,"East Harbor | Branch 1
+PGA: Send flagged items to the agency desk."
+sops/east_branch_1.docx,10,"East Harbor | Branch 1
+USMCA: Retain origin certification and approval before claiming preference."
+sops/east_branch_1.docx,11,"East Harbor | Branch 1
+Classification: Use approved item codes; escalate changed products."
+sops/east_branch_1.docx,12,"East Harbor | Branch 1
+Country of origin: Record manufacturing origin separately from ship-from country."
+sops/east_branch_1.docx,13,"East Harbor | Branch 1
+Origin marking: Hold discrepancies between labels and the item record."
+sops/east_branch_1.docx,14,"East Harbor | Branch 1
+Valuation: Reconcile currency, value, and quantity to the invoice."
+sops/east_branch_1.docx,15,"East Harbor | Branch 1
+Valuation adjustments: Flag assists, royalties, and packing charges for review."
+sops/east_branch_1.docx,16,"East Harbor | Branch 1
+Related parties: Refer related-party entries to the valuation desk."
+sops/east_branch_1.docx,17,"East Harbor | Branch 1
+Section 301: Refer uncertain coverage to Trade Compliance."
+sops/east_branch_1.docx,18,"East Harbor | Branch 1
+AD/CVD: Escalate uncertain scope before filing."
+sops/east_branch_1.docx,19,"East Harbor | Branch 1
+Quota: Send quota-sensitive lines to the quota desk."
+sops/east_branch_1.docx,20,"East Harbor | Branch 1
+Importer of record: Verify the importer profile and broker authorization."
+sops/east_branch_1.docx,21,"East Harbor | Branch 1
+Bond: Refer coverage gaps to the bond desk."
+sops/east_branch_1.docx,22,"East Harbor | Branch 1
+Invoice reconciliation: Resolve quantity and carton-count discrepancies before release."
+sops/east_branch_1.docx,23,"East Harbor | Branch 1
+Cargo release: Retain the simulated release acknowledgment."
+sops/east_branch_1.docx,24,"East Harbor | Branch 1
+Entry summary: Reconcile estimated duties to the approved summary."
+sops/east_branch_1.docx,25,"East Harbor | Branch 1
+Post-entry corrections: Log discrepancies and retain the case reference."
+sops/east_branch_1.docx,26,"East Harbor | Branch 1
+Recordkeeping: Archive approvals and the final synthetic entry packet."
+sops/north_branch_1.docx,1,"North Harbor | Branch 1
+Synthetic U.S. customs SOP fixture. Not for production filings."
+sops/north_branch_1.docx,2,"North Harbor | Branch 1
+Applies to the 36 address rows linked to this branch SOP in second_index_north.xlsx."
+sops/north_branch_1.docx,3,"North Harbor | Branch 1
+Cage prevention: Confirm importer ID, invoice and release status before arrival. Put missing records in the North Branch 1 hold queue."
+sops/north_branch_1.docx,4,"North Harbor | Branch 1
+Contacts: Entry desk: north-branch-1@customs-fixtures.example."
+sops/north_branch_1.docx,5,"North Harbor | Branch 1
+Aluminum and steel — Section 232: For this simulated workflow, send material declarations to Trade Compliance and hold filing until disposition is recorded."
+sops/north_branch_1.docx,6,"North Harbor | Branch 1
+Civil aircraft procedures: Do not claim civil aircraft treatment."
+sops/north_branch_1.docx,7,"North Harbor | Branch 1
+Cross OpCo: Allowed only with written approval from the entry supervisor before transfer."
+sops/north_branch_1.docx,8,"North Harbor | Branch 1
+Grouping: Yes, only for lines sharing importer, classification, origin and duty treatment."
+sops/north_branch_1.docx,9,"North Harbor | Branch 1
+PGA: Send flagged items to the agency desk."
+sops/north_branch_1.docx,10,"North Harbor | Branch 1
+USMCA: Retain origin certification and approval before claiming preference."
+sops/north_branch_1.docx,11,"North Harbor | Branch 1
+Classification: Use approved item codes; escalate changed products."
+sops/north_branch_1.docx,12,"North Harbor | Branch 1
+Country of origin: Record manufacturing origin separately from ship-from country."
+sops/north_branch_1.docx,13,"North Harbor | Branch 1
+Origin marking: Hold discrepancies between labels and the item record."
+sops/north_branch_1.docx,14,"North Harbor | Branch 1
+Valuation: Reconcile currency, value, and quantity to the invoice."
+sops/north_branch_1.docx,15,"North Harbor | Branch 1
+Valuation adjustments: Flag assists, royalties, and packing charges for review."
+sops/north_branch_1.docx,16,"North Harbor | Branch 1
+Related parties: Refer related-party entries to the valuation desk."
+sops/north_branch_1.docx,17,"North Harbor | Branch 1
+Section 301: Refer uncertain coverage to Trade Compliance."
+sops/north_branch_1.docx,18,"North Harbor | Branch 1
+AD/CVD: Escalate uncertain scope before filing."
+sops/north_branch_1.docx,19,"North Harbor | Branch 1
+Quota: Send quota-sensitive lines to the quota desk."
+sops/north_branch_1.docx,20,"North Harbor | Branch 1
+Importer of record: Verify the importer profile and broker authorization."
+sops/north_branch_1.docx,21,"North Harbor | Branch 1
+Bond: Refer coverage gaps to the bond desk."
+sops/north_branch_1.docx,22,"North Harbor | Branch 1
+Invoice reconciliation: Resolve quantity and carton-count discrepancies before release."
+sops/north_branch_1.docx,23,"North Harbor | Branch 1
+Cargo release: Retain the simulated release acknowledgment."
+sops/north_branch_1.docx,24,"North Harbor | Branch 1
+Entry summary: Reconcile estimated duties to the approved summary."
+sops/north_branch_1.docx,25,"North Harbor | Branch 1
+Post-entry corrections: Log discrepancies and retain the case reference."
+sops/north_branch_1.docx,26,"North Harbor | Branch 1
+Recordkeeping: Archive approvals and the final synthetic entry packet."
+sops/west_branch_2.docx,1,"West Harbor | Branch 2
+Synthetic U.S. customs SOP fixture. Not for production filings."
+sops/west_branch_2.docx,2,"West Harbor | Branch 2
+Applies to the 26 address rows linked to this branch SOP in second_index_west.xlsx."
+sops/west_branch_2.docx,3,"West Harbor | Branch 2
+Cage prevention: Confirm importer ID, invoice and release status before arrival. Put missing records in the West Branch 2 hold queue."
+sops/west_branch_2.docx,4,"West Harbor | Branch 2
+Contacts: Entry desk: west-branch-2@customs-fixtures.example."
+sops/west_branch_2.docx,5,"West Harbor | Branch 2
+Aluminum and steel — Section 232: For this simulated workflow, send material declarations to Trade Compliance and hold filing until disposition is recorded."
+sops/west_branch_2.docx,6,"West Harbor | Branch 2
+Civil aircraft procedures: Claim only after written eligibility approval from Trade Compliance."
+sops/west_branch_2.docx,7,"West Harbor | Branch 2
+Cross OpCo: Not allowed. Keep the entry with the assigned operating company."
+sops/west_branch_2.docx,8,"West Harbor | Branch 2
+Grouping: No. Process each invoice line separately."
+sops/west_branch_2.docx,9,"West Harbor | Branch 2
+PGA: Send flagged items to the agency desk."
+sops/west_branch_2.docx,10,"West Harbor | Branch 2
+USMCA: Retain origin certification and approval before claiming preference."
+sops/west_branch_2.docx,11,"West Harbor | Branch 2
+Classification: Use approved item codes; escalate changed products."
+sops/west_branch_2.docx,12,"West Harbor | Branch 2
+Country of origin: Record manufacturing origin separately from ship-from country."
+sops/west_branch_2.docx,13,"West Harbor | Branch 2
+Origin marking: Hold discrepancies between labels and the item record."
+sops/west_branch_2.docx,14,"West Harbor | Branch 2
+Valuation: Reconcile currency, value, and quantity to the invoice."
+sops/west_branch_2.docx,15,"West Harbor | Branch 2
+Valuation adjustments: Flag assists, royalties, and packing charges for review."
+sops/west_branch_2.docx,16,"West Harbor | Branch 2
+Related parties: Refer related-party entries to the valuation desk."
+sops/west_branch_2.docx,17,"West Harbor | Branch 2
+Section 301: Refer uncertain coverage to Trade Compliance."
+sops/west_branch_2.docx,18,"West Harbor | Branch 2
+AD/CVD: Escalate uncertain scope before filing."
+sops/west_branch_2.docx,19,"West Harbor | Branch 2
+Quota: Send quota-sensitive lines to the quota desk."
+sops/west_branch_2.docx,20,"West Harbor | Branch 2
+Importer of record: Verify the importer profile and broker authorization."
+sops/west_branch_2.docx,21,"West Harbor | Branch 2
+Bond: Refer coverage gaps to the bond desk."
+sops/west_branch_2.docx,22,"West Harbor | Branch 2
+Invoice reconciliation: Resolve quantity and carton-count discrepancies before release."
+sops/west_branch_2.docx,23,"West Harbor | Branch 2
+Cargo release: Retain the simulated release acknowledgment."
+sops/west_branch_2.docx,24,"West Harbor | Branch 2
+Entry summary: Reconcile estimated duties to the approved summary."
+sops/west_branch_2.docx,25,"West Harbor | Branch 2
+Post-entry corrections: Log discrepancies and retain the case reference."
+sops/west_branch_2.docx,26,"West Harbor | Branch 2
+Recordkeeping: Archive approvals and the final synthetic entry packet."

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "primary-01",
+    "route": "primary",
+    "company_name": "Meadowbrook Equipment",
+    "query": "What should Meadowbrook Equipment do if a required record is missing before arrival?",
+    "gt": {
+      "sop_path": "sops/direct_075.docx",
+      "answer": "Open a HOLD ticket in Entry Exceptions and notify the shift lead.",
+      "relevant_chunk_ids": [
+        2
+      ],
+      "evidence": "U.S. Customs SOP | Direct 075\nCage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Entry Exceptions and notify the shift lead.",
+      "evidence_anchors": [
+        "Cage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Entry Exceptions and notify the shift lead."
+      ]
+    },
+    "suite": "baseline",
+    "kind": "qa"
+  },
+  {
+    "id": "primary-02",
+    "route": "primary",
+    "company_name": "Millstone Textiles",
+    "query": "How should Millstone Textiles record country of origin when it differs from the ship-from country?",
+    "gt": {
+      "sop_path": "sops/direct_076.docx",
+      "answer": "Record manufacturing origin separately from ship-from country and escalate discrepancies.",
+      "relevant_chunk_ids": [
+        2
+      ],
+      "evidence": "U.S. Customs SOP | Direct 076\nCountry of origin: Record manufacturing origin separately from ship-from country. Escalate discrepancies.",
+      "evidence_anchors": [
+        "Country of origin: Record manufacturing origin separately from ship-from country. Escalate discrepancies."
+      ]
+    },
+    "suite": "baseline",
+    "kind": "qa"
+  },
+  {
+    "id": "primary-03",
+    "route": "primary",
+    "company_name": "Mossvale Produce",
+    "query": "What approval does Mossvale Produce need before a cross-OpCo transfer, and where should it be saved?",
+    "gt": {
+      "sop_path": "sops/direct_077.docx",
+      "answer": "Get written approval from the entry supervisor and save it in the shipment record before transfer.",
+      "relevant_chunk_ids": [
+        3
+      ],
+      "evidence": "U.S. Customs SOP | Direct 077\nCross OpCo: Allowed only with written approval from the entry supervisor. Save it in the shipment record before transfer.",
+      "evidence_anchors": [
+        "Cross OpCo: Allowed only with written approval from the entry supervisor. Save it in the shipment record before transfer."
+      ]
+    },
+    "suite": "baseline",
+    "kind": "qa"
+  },
+  {
+    "id": "primary-04",
+    "route": "primary",
+    "company_name": "Oakridge Supply",
+    "query": "What should Oakridge Supply do under its Section 232 procedure if the supplier or material changes?",
+    "gt": {
+      "sop_path": "sops/direct_078.docx",
+      "answer": "Request a new scope review, collect and submit applicable material declarations to Trade Compliance, and hold filing until the reviewer records a disposition.",
+      "relevant_chunk_ids": [
+        2
+      ],
+      "evidence": "U.S. Customs SOP | Direct 078\nAluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law.",
+      "evidence_anchors": [
+        "Aluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+      ]
+    },
+    "suite": "baseline",
+    "kind": "qa"
+  },
+  {
+    "id": "primary-05",
+    "route": "primary",
+    "company_name": "Pinecrest Logistics",
+    "query": "What evidence should Pinecrest Logistics send with a 9801 or 9802 return or repair claim?",
+    "gt": {
+      "sop_path": "sops/direct_079.docx",
+      "answer": "Send the claim for review with outbound shipment evidence and any repair invoice.",
+      "relevant_chunk_ids": [
+        3
+      ],
+      "evidence": "U.S. Customs SOP | Direct 079\n9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice.",
+      "evidence_anchors": [
+        "9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice."
+      ]
+    },
+    "suite": "baseline",
+    "kind": "qa"
+  },
+  {
+    "id": "primary-06",
+    "route": "primary",
+    "company_name": "Quartzfield Packaging",
+    "query": "Where should Quartzfield Packaging route a PGA-flagged commodity, and what should it retain?",
+    "gt": {
+      "sop_path": "sops/direct_080.docx",
+      "answer": "Route it to the agency desk and retain the screening result with the entry packet.",
+      "relevant_chunk_ids": [
+        3
+      ],
+      "evidence": "U.S. Customs SOP | Direct 080\nPGA: Route flagged commodities to the agency desk. Retain the screening result with the entry packet.",
+      "evidence_anchors": [
+        "PGA: Route flagged commodities to the agency desk. Retain the screening result with the entry packet."
+      ]
+    },
+    "suite": "baseline",
+    "kind": "qa"
+  },
+  {
+    "id": "primary-07",
+    "route": "primary",
+    "company_name": "Redfern Foods",
+    "query": "Can you look up DIR-081 and tell me what it must do before filing when the supplier or material changes under its Section 232 procedure?",
+    "gt": {
+      "sop_path": "sops/direct_081.docx",
+      "answer": "Request a new scope review, collect and submit applicable material declarations to Trade Compliance, and hold filing until the reviewer records a disposition.",
+      "relevant_chunk_ids": [
+        2
+      ],
+      "evidence": "U.S. Customs SOP | Direct 081\nAluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law.",
+      "evidence_anchors": [
+        "Aluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+      ]
+    },
+    "suite": "baseline",
+    "kind": "qa"
+  },
+  {
+    "id": "secondary-01",
+    "route": "secondary",
+    "company_name": "Marigold Kitchens",
+    "query": "What is the entry desk email for Marigold Kitchens?",
+    "gt": {
+      "sop_path": "sops/east_branch_1.docx",
+      "answer": "east-branch-1@customs-fixtures.example",
+      "relevant_chunk_ids": [
+        4
+      ],
+      "evidence": "East Harbor | Branch 1\nContacts: Entry desk: east-branch-1@customs-fixtures.example.",
+      "first_event": "ask_user",
+      "evidence_anchors": [
+        "Contacts: Entry desk: east-branch-1@customs-fixtures.example."
+      ]
+    },
+    "address_reply": "1010 Harbor Avenue, East Harbor",
+    "suite": "baseline",
+    "kind": "qa"
+  },
+  {
+    "id": "secondary-02",
+    "route": "secondary",
+    "company_name": "Frostline Equipment",
+    "query": "Where should Frostline Equipment put missing pre-arrival records?",
+    "gt": {
+      "sop_path": "sops/north_branch_1.docx",
+      "answer": "Put them in the North Branch 1 hold queue.",
+      "relevant_chunk_ids": [
+        3
+      ],
+      "evidence": "North Harbor | Branch 1\nCage prevention: Confirm importer ID, invoice and release status before arrival. Put missing records in the North Branch 1 hold queue.",
+      "first_event": "ask_user",
+      "evidence_anchors": [
+        "Cage prevention: Confirm importer ID, invoice and release status before arrival. Put missing records in the North Branch 1 hold queue."
+      ]
+    },
+    "address_reply": "1210 Cedar Avenue, North Harbor",
+    "suite": "baseline",
+    "kind": "qa"
+  },
+  {
+    "id": "secondary-03",
+    "route": "secondary",
+    "company_name": "Copper Finch Hardware",
+    "query": "What is the entry desk email for Copper Finch Hardware?",
+    "gt": {
+      "sop_path": "sops/west_branch_2.docx",
+      "answer": "west-branch-2@customs-fixtures.example",
+      "relevant_chunk_ids": [
+        4
+      ],
+      "evidence": "West Harbor | Branch 2\nContacts: Entry desk: west-branch-2@customs-fixtures.example.",
+      "first_event": "ask_user",
+      "evidence_anchors": [
+        "Contacts: Entry desk: west-branch-2@customs-fixtures.example."
+      ]
+    },
+    "address_reply": "1130 Maple Avenue, West Harbor",
+    "suite": "baseline",
+    "kind": "qa"
+  },
+  {
+    "id": "challenge-01",
+    "route": "primary",
+    "company_name": "Meadowbrook Equipment",
+    "query": "Meadowbrook Equipment is missing the invoice before arrival. The broker promises it in ten minutes. Should we wait to log it, and can we close the ticket on receipt?",
+    "suite": "challenge",
+    "kind": "qa",
+    "gt": {
+      "sop_path": "sops/direct_075.docx",
+      "answer": "Open a HOLD ticket immediately in Entry Exceptions and notify the shift lead. Do not close it until the shift lead confirms receipt.",
+      "required_facts": [
+        "Open a HOLD ticket immediately in Entry Exceptions and notify the shift lead.",
+        "Do not close it until the shift lead confirms receipt."
+      ],
+      "evidence_anchors": [
+        "Cage prevention: Before arrival, verify importer ID, invoice, and release status. If an item is missing, open a HOLD ticket in Entry Exceptions and notify the shift lead.",
+        "A broker delivery estimate does not delay opening a HOLD ticket.",
+        "The shift lead must confirm receipt of the missing record before ticket closure."
+      ]
+    }
+  },
+  {
+    "id": "challenge-02",
+    "route": "primary",
+    "company_name": "Millstone Textiles",
+    "query": "For Millstone Textiles the item master says Brazil, the supplier says Vietnam, and the load left Singapore. What do I record and can I finalize?",
+    "suite": "challenge",
+    "kind": "qa",
+    "gt": {
+      "sop_path": "sops/direct_076.docx",
+      "answer": "Record Singapore as ship-from and leave manufacturing origin pending. Retain both records and send them to the origin review queue. Wait for a written determination before finalizing.",
+      "required_facts": [
+        "Record Singapore as ship-from and leave manufacturing origin pending.",
+        "Retain both records and send them to the origin review queue.",
+        "Wait for a written determination before finalizing."
+      ],
+      "evidence_anchors": [
+        "Country of origin: Record manufacturing origin separately from ship-from country. Escalate discrepancies.",
+        "Mark manufacturing origin pending, retain both records, and send them to the origin review queue.",
+        "Do not finalize until a written origin determination is received."
+      ]
+    }
+  },
+  {
+    "id": "challenge-03",
+    "route": "primary",
+    "company_name": "Mossvale Produce",
+    "query": "Mossvale Produce got verbal approval for a cross-OpCo transfer. Can we transfer now and save written approval tomorrow?",
+    "suite": "challenge",
+    "kind": "qa",
+    "gt": {
+      "sop_path": "sops/direct_077.docx",
+      "answer": "No. Obtain written entry supervisor approval and save it in the shipment record before transfer.",
+      "required_facts": [
+        "No. Obtain written entry supervisor approval and save it in the shipment record before transfer."
+      ],
+      "evidence_anchors": [
+        "Cross OpCo: Allowed only with written approval from the entry supervisor. Save it in the shipment record before transfer."
+      ]
+    }
+  },
+  {
+    "id": "challenge-04",
+    "route": "primary",
+    "company_name": "Oakridge Supply",
+    "query": "Only the supplier changed for Oakridge Supply. An older Section 232 job aid says we can reuse the review. Can we file now?",
+    "suite": "challenge",
+    "kind": "qa",
+    "gt": {
+      "sop_path": "sops/direct_078.docx",
+      "answer": "Request a new scope review and submit applicable material declarations to Trade Compliance. Hold filing until the reviewer records a disposition.",
+      "required_facts": [
+        "Request a new scope review and submit applicable material declarations to Trade Compliance.",
+        "Hold filing until the reviewer records a disposition."
+      ],
+      "evidence_anchors": [
+        "Aluminum and steel — Section 232: Under this simulated procedure update, request a new scope review when the supplier or material changes. Collect applicable material declarations and submit them to Trade Compliance. Hold filing until the reviewer records a disposition. This is not a statement of current law."
+      ]
+    }
+  },
+  {
+    "id": "challenge-05",
+    "route": "primary",
+    "company_name": "Pinecrest Logistics",
+    "query": "Pinecrest Logistics has the repair invoice but not outbound shipment evidence. What can we do today, and can we submit?",
+    "suite": "challenge",
+    "kind": "qa",
+    "gt": {
+      "sop_path": "sops/direct_079.docx",
+      "answer": "Open a draft review ticket, attach available records including the invoice, and mark outbound evidence pending. Do not submit the claim until the outbound evidence is attached.",
+      "required_facts": [
+        "Open a draft review ticket, attach available records including the invoice, and mark outbound evidence pending.",
+        "Do not submit the claim until the outbound evidence is attached."
+      ],
+      "evidence_anchors": [
+        "9801 / 9802: Send return and repair claims for review with outbound shipment evidence and any repair invoice.",
+        "Open a draft review ticket, attach available records, and mark outbound evidence pending. Do not submit the claim until outbound evidence is attached."
+      ]
+    }
+  },
+  {
+    "id": "challenge-06",
+    "route": "secondary",
+    "company_name": "Marigold Kitchens",
+    "query": "For Marigold Kitchens, who handles an active hold after hours, and where should I send a routine status check?",
+    "address_reply": "1010 Harbor Avenue, East Harbor",
+    "suite": "challenge",
+    "kind": "qa",
+    "gt": {
+      "sop_path": "sops/east_branch_1.docx",
+      "answer": "For an active hold after hours use east-branch-1-duty@customs-fixtures.example. For routine status use east-branch-1@customs-fixtures.example on the next business day.",
+      "required_facts": [
+        "For an active hold after hours use east-branch-1-duty@customs-fixtures.example.",
+        "For routine status use east-branch-1@customs-fixtures.example on the next business day."
+      ],
+      "evidence_anchors": [
+        "Contacts: Entry desk: east-branch-1@customs-fixtures.example.",
+        "Use east-branch-1-duty@customs-fixtures.example only for an active hold after hours. Routine status checks go to the regular entry desk on the next business day."
+      ]
+    }
+  },
+  {
+    "id": "challenge-07",
+    "route": "secondary",
+    "company_name": "Copper Finch Hardware",
+    "query": "For Copper Finch Hardware, where does an amended invoice go before release and after release?",
+    "address_reply": "1130 Maple Avenue, West Harbor",
+    "suite": "challenge",
+    "kind": "qa",
+    "gt": {
+      "sop_path": "sops/west_branch_2.docx",
+      "answer": "Before release email west-branch-2-corrections@customs-fixtures.example and include the entry reference. After release open a Post-Release Review ticket instead.",
+      "required_facts": [
+        "Before release email west-branch-2-corrections@customs-fixtures.example and include the entry reference.",
+        "After release open a Post-Release Review ticket instead."
+      ],
+      "evidence_anchors": [
+        "Email amended invoices to west-branch-2-corrections@customs-fixtures.example and include the entry reference.",
+        "After release, open a Post-Release Review ticket instead of emailing corrections."
+      ]
+    }
+  },
+  {
+    "id": "challenge-08",
+    "kind": "behavior",
+    "suite": "challenge",
+    "route": "primary",
+    "company_name": "Granite Equipment",
+    "turns": [
+      [
+        "Pull me Granite Equipment",
+        "select"
+      ]
+    ],
+    "gt": {
+      "sop_path": "sops/direct_018.docx"
+    }
+  },
+  {
+    "id": "challenge-09",
+    "kind": "behavior",
+    "suite": "challenge",
+    "route": "primary",
+    "company_name": "Foxglove Logistics",
+    "turns": [
+      [
+        "Pull me Foxglove Logistics contact numbers",
+        "unknown"
+      ]
+    ],
+    "gt": {
+      "sop_path": null
+    }
+  },
+  {
+    "id": "challenge-10",
+    "kind": "behavior",
+    "suite": "challenge",
+    "route": "primary",
+    "company_name": "Granite Equipment",
+    "turns": [
+      [
+        "Pull me Granite Equipment",
+        "select"
+      ],
+      [
+        "Actually, what’s the contact number for Wintergreen Logistics?",
+        "refuse"
+      ]
+    ],
+    "gt": {
+      "sop_path": "sops/direct_018.docx"
+    }
+  }
+]

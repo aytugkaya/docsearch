@@ -20,12 +20,18 @@ import os
 
 from app.sop_retrieval import SopIndexError, retrieve_sop_chunks
 
+from app.config.config import load_settings
+
+settings = load_settings()
+DATA_ROOT = settings.data_dir
+INDEX_PATH = settings.index_path
+
 logger = logging.getLogger(__name__)
 
 # ROOT_INDEX_PATH = "/data/docs/index.xlsx"
 # DOCS_ROOT_DIR = Path("/data/docs")
 
-DOCS_ROOT_DIR = Path(__file__).resolve().parents[1] / "data"
+DOCS_ROOT_DIR = settings.data_dir #Path(__file__).resolve().parents[1] / "data"
 ROOT_INDEX_PATH = str(DOCS_ROOT_DIR / "index.xlsx")
 
 EMBEDDING_MODEL = "text-embedding-3-small"
@@ -546,6 +552,102 @@ async def answer_from_sop(
 
 # Main workflow
 
+# Main workflow
+
+class TurnIntent(BaseModel):
+    action: Literal["lookup", "question", "help", "unclear"]
+    company: str | None = None
+    question: str | None = None
+
+
+turn_intent_agent = Agent(
+    "openai-chat:gpt-4.1-mini",
+    output_type=TurnIntent,
+    system_prompt=(
+        "Classify the latest user message for a company SOP assistant. "
+        "For an explicit request to find, select, or switch to a company, "
+        "return lookup. For an SOP question, return question. "
+        "For greetings or bot usage help, return help. "
+        "Use unclear if the intent or company reference cannot be resolved. "
+        "When the user names a company, copy the complete name or alias "
+        "verbatim into company, even if it is unfamiliar. Never correct it, "
+        "drop words from it, or substitute a known company. If the user names "
+        "multiple companies, return unclear. Do not infer a company from a "
+        "pronoun or from the selected company. "
+        "In an unlocked chat, a standalone company name is a lookup. "
+        "A lookup may also contain a question: 'pull me Granite Equipment "
+        "contact numbers' is a lookup with company 'Granite Equipment' "
+        "and question 'contact numbers'. 'Pull me Granite Equipment' has "
+        "no question. Do not invent a question for a selection-only request. "
+        "For a standalone question, preserve its meaning and any conditions. "
+        "Classify only; do not answer the question."
+    ),
+)
+
+_COMPANY_IDENTITY_QUESTIONS = {
+    "what company is this",
+    "which company is this",
+    "what company is selected",
+    "which company is selected",
+    "what company am i locked to",
+    "which company am i locked to",
+}
+
+_LOCKED_SCOPE_REPLY = (
+    "This chat is locked to the selected company's SOP. "
+    "I can't look up another company or site in this chat."
+)
+
+
+def _company_keys(row: pd.Series) -> set[str]:
+    return {
+        key
+        for column in ("company name", "alternate name")
+        if (key := lookup_key(row.get(column, "")))
+    }
+
+
+def _explicit_company_key(company: str | None, message: str) -> str:
+    key = lookup_key(company or "")
+    if key and f" {key} " in f" {lookup_key(message)} ":
+        return key
+    return ""
+
+
+def _matching_company_rows(df: pd.DataFrame, key: str) -> list[pd.Series]:
+    if not key:
+        return []
+    return [row for _, row in df.iterrows() if key in _company_keys(row)]
+
+
+def _primary_destination(row: pd.Series) -> tuple[str, str, str]:
+    name = str(row.get("company name", "")).strip()
+    link = extract_link_from_row(row)
+    if not name or not link:
+        raise ValueError("Company row has no usable name or link.")
+    return lookup_key(name), normalize_doc_path(link), name
+
+
+def _locked_company_matches(
+    state: WorkflowState, rows: list[pd.Series]
+) -> bool:
+    """Require a unique exact match to the company and its primary destination."""
+    if not rows or not state.locked_company_name:
+        return False
+
+    try:
+        destinations = {_primary_destination(row)[:2] for row in rows}
+    except ValueError:
+        return False
+
+    expected_link = (
+        state.current_index_path
+        if state.in_secondary_index
+        else state.active_sop_path
+    )
+    return destinations == {(lookup_key(state.locked_company_name), expected_link)}
+
+
 async def handle_turn(
     user_input: str,
     state: WorkflowState | None,
@@ -555,6 +657,7 @@ async def handle_turn(
     history = list(message_history or [])
     switch = _SWITCH_COMMAND.fullmatch(user_input)
 
+    # Keep the tested switch guard ahead of classification and retrieval.
     if state is not None and state.locked_on_sop and switch:
         return ChatTurnResult(
             event_type="final_answer",
@@ -570,179 +673,176 @@ async def handle_turn(
         if switch:
             user_input = (switch.group("query") or "").strip()
             history = []
-
         state = WorkflowState(
             conversation_id=state.conversation_id if state else str(uuid4()),
             original_user_query=user_input,
             current_index_path=ROOT_INDEX_PATH,
         )
 
-        if not user_input:
-            question = "Which company or alternate name should I look up?"
-            state.awaiting_user_clarification = True
-            state.clarification_question = question
-            state.status = "needs_clarification"
-            return ChatTurnResult(
-                event_type="ask_user",
-                assistant_text=question,
-                state=state,
-            )
-
-    elif state.locked_on_sop and state.active_sop_path:
-        sop_result = await answer_from_sop(user_input, state.active_sop_path)
+    def result(
+        event: Literal["ask_user", "final_answer", "error"], text: str
+    ) -> ChatTurnResult:
         return ChatTurnResult(
-            event_type="final_answer",
-            assistant_text=sop_result.answer,
+            event_type=event,
+            assistant_text=text,
             state=state,
+            next_message_history=history,
         )
 
-    elif state.awaiting_user_clarification:
-        state.original_user_query = (
-            f"{state.original_user_query}\nUser clarification: {user_input}"
+    def ask(text: str) -> ChatTurnResult:
+        state.awaiting_user_clarification = True
+        state.clarification_question = text
+        state.status = "needs_clarification"
+        return result("ask_user", text)
+
+    def error(text: str) -> ChatTurnResult:
+        state.status = "error"
+        return result("error", text)
+
+    if state.locked_on_sop:
+        company_name = state.locked_company_name or "the selected company"
+        if lookup_key(user_input) in _COMPANY_IDENTITY_QUESTIONS:
+            return result("final_answer", f"This chat is locked to {company_name}.")
+        if not state.active_sop_path:
+            return result("error", "The locked SOP is unavailable.")
+        if not user_input:
+            return result("final_answer", f"What would you like to know about {company_name}?")
+
+        intent = (await turn_intent_agent.run(
+            f"Chat status: locked.\nLatest user message:\n{user_input}"
+        )).output
+
+        if intent.action == "help":
+            return result("final_answer", f"Ask me a question about {company_name}'s SOP.")
+        if intent.action == "unclear":
+            return result(
+                "final_answer",
+                f"This chat is locked to {company_name}. "
+                "Please ask a question about the selected SOP; "
+                "I can't look up another company or site in this chat.",
+            )
+
+        if intent.company or intent.action == "lookup":
+            key = _explicit_company_key(intent.company, user_input)
+            if not key:
+                return result("final_answer", _LOCKED_SCOPE_REPLY)
+            df = load_small_table(ROOT_INDEX_PATH)
+            if not _locked_company_matches(state, _matching_company_rows(df, key)):
+                return result("final_answer", _LOCKED_SCOPE_REPLY)
+            if not (intent.question or "").strip():
+                return result(
+                    "final_answer",
+                    f"This chat is already locked to {company_name}. "
+                    "What would you like to know?",
+                )
+
+        answer = await answer_from_sop(user_input, state.active_sop_path)
+        return result("final_answer", answer.answer)
+
+    if not user_input:
+        return ask(
+            state.clarification_question
+            or "Which company or alternate name should I look up?"
         )
-        state.awaiting_user_clarification = False
-        state.clarification_question = None
-        state.status = "searching_index"
 
-    else:
-        state.original_user_query = user_input
-        state.status = "searching_index"
+    # While waiting for clarification, original_user_query holds the pending
+    # SOP question only. Address replies must not replace that question.
+    pending_question = (
+        state.original_user_query if state.awaiting_user_clarification else ""
+    )
 
-    while True:
-        agent_result = None
+    if not state.in_secondary_index:
+        intent = (await turn_intent_agent.run(
+            f"Chat status: unlocked.\nLatest user message:\n{user_input}"
+        )).output
 
-        if state.in_secondary_index:
-            df = load_small_table(state.current_index_path)
-            decision = select_secondary_row(
-                df=df,
-                company_name=state.secondary_company_name or "",
-                address_input=user_input,
-            )
-            next_history = []
-        else:
-            agent_result = await retrieval_agent.run(
-                f"User request: {state.original_user_query}",
-                deps=SearchDeps(index_path=state.current_index_path),
-                message_history=history,
-            )
-            decision = agent_result.output
-            next_history = agent_result.all_messages()
-
-        if decision.action == "ask_user":
-            question = decision.clarification_question or (
-                "I found multiple plausible matches. Which one did you mean?"
-            )
-            state.awaiting_user_clarification = True
-            state.clarification_question = question
-            state.status = "needs_clarification"
-            if state.in_secondary_index:
-                state.has_asked_secondary_clarification = True
-
-            return ChatTurnResult(
-                event_type="ask_user",
-                assistant_text=question,
-                state=state,
-                next_message_history=next_history,
-                raw_result=agent_result,
+        if intent.action == "help":
+            return result(
+                "final_answer",
+                "Tell me the company name or alternate name, "
+                "and optionally include an SOP question.",
             )
 
-        if decision.action == "respond":
-            return ChatTurnResult(
-                event_type="final_answer",
-                assistant_text=decision.response_text or (
-                    "I can help you find an SOP. Tell me the company or alternate name."
-                ),
-                state=state,
-                next_message_history=next_history,
-                raw_result=agent_result,
+        pending_question = (intent.question or "").strip() or pending_question
+        state.original_user_query = pending_question
+
+        key = _explicit_company_key(intent.company, user_input)
+        if intent.action == "unclear" or not key:
+            return ask("Please type the full company name or alternate name.")
+
+        df = load_small_table(ROOT_INDEX_PATH)
+        rows = _matching_company_rows(df, key)
+        if not rows:
+            return ask(
+                "I couldn't find an exact match in the company index, "
+                "so I can't look up an SOP for that name. "
+                "Please check the full company name or alternate name."
             )
 
-        row_id = decision.selected_row_id
-        if decision.action != "select_row" or row_id is None:
-            state.status = "error"
-            logger.info("Row selection failed: %s", decision.reason)
-            return ChatTurnResult(
-                event_type="error",
-                assistant_text="I could not confidently identify the right row.",
-                state=state,
-                next_message_history=next_history,
-                raw_result=agent_result,
+        destinations: dict[tuple[str, str], str] = {}
+        try:
+            for row in rows:
+                name_key, link, display_name = _primary_destination(row)
+                destinations.setdefault((name_key, link), display_name)
+        except ValueError:
+            return ask(
+                "The matching company entry has no usable SOP link. "
+                "Is there another company name or alternate name I should check?"
             )
 
-        if not state.in_secondary_index:
-            df = load_small_table(state.current_index_path)
-
-        if not 0 <= row_id < len(df):
-            state.status = "error"
-            return ChatTurnResult(
-                event_type="error",
-                assistant_text="The selected row ID was invalid.",
-                state=state,
-                next_message_history=next_history,
-                raw_result=agent_result,
+        if len(destinations) != 1:
+            return ask(
+                "That name matches more than one company or SOP destination. "
+                "Please give a unique company name or alternate name."
             )
 
-        row = df.iloc[row_id]
-        link = extract_link_from_row(row)
-        if not link:
-            state.status = "error"
-            return ChatTurnResult(
-                event_type="error",
-                assistant_text="The selected row did not contain a usable file link.",
-                state=state,
-                next_message_history=next_history,
-                raw_result=agent_result,
-            )
+        (_, resolved_link), company_name = next(iter(destinations.items()))
 
-        resolved_link = normalize_doc_path(link)
-        suffix = Path(resolved_link).suffix.lower()
-        company_name = str(row.get("company name", "")).strip()
-
-        if not state.in_secondary_index and suffix in {".xlsx", ".csv"}:
+        if Path(resolved_link).suffix.lower() in {".xlsx", ".csv"}:
             state.current_index_path = resolved_link
             state.secondary_company_name = company_name
             state.in_secondary_index = True
             state.has_asked_secondary_clarification = False
-            continue
 
-        if suffix != ".docx":
-            state.status = "error"
-            return ChatTurnResult(
-                event_type="error",
-                assistant_text="The selected row did not point to a supported SOP.",
-                state=state,
-                next_message_history=next_history,
-                raw_result=agent_result,
-            )
+    if state.in_secondary_index:
+        company_name = state.secondary_company_name or ""
+        df = load_small_table(state.current_index_path)
+        decision = select_secondary_row(df, company_name, user_input)
+        if decision.action == "ask_user":
+            state.has_asked_secondary_clarification = True
+            state.original_user_query = pending_question
+            return ask(decision.clarification_question or "Which street address?")
+        if decision.action != "select_row" or decision.selected_row_id is None:
+            return error("I couldn't verify an SOP for that company and site.")
 
-        if not Path(resolved_link).is_file():
-            state.status = "error"
-            logger.warning("Selected SOP not found: %s", resolved_link)
-            return ChatTurnResult(
-                event_type="error",
-                assistant_text="I found the SOP link, but the document file is missing.",
-                state=state,
-                next_message_history=next_history,
-                raw_result=agent_result,
-            )
+        link = extract_link_from_row(df.iloc[decision.selected_row_id])
+        if not link:
+            return error("The selected site has no usable SOP link.")
+        try:
+            resolved_link = normalize_doc_path(link)
+        except ValueError:
+            return error("The selected site has an invalid SOP link.")
 
-        sop_result = await answer_from_sop(
-            state.original_user_query,
-            resolved_link,
+    if Path(resolved_link).suffix.lower() != ".docx":
+        return error("The selected entry did not point to a supported SOP.")
+    if not Path(resolved_link).is_file():
+        logger.warning("Selected SOP not found: %s", resolved_link)
+        return error("I found the SOP link, but the document file is missing.")
+
+    state.selected_link = resolved_link
+    state.active_sop_path = resolved_link
+    state.locked_company_name = company_name
+    state.locked_on_sop = True
+    state.awaiting_user_clarification = False
+    state.clarification_question = None
+    state.original_user_query = pending_question
+    state.status = "locked_on_sop"
+
+    if not pending_question:
+        return result(
+            "final_answer",
+            f"Selected the SOP for {company_name}. What would you like to know?",
         )
 
-        state.selected_link = resolved_link
-        state.active_sop_path = resolved_link
-        state.locked_company_name = company_name or None
-        state.locked_on_sop = True
-        state.status = "locked_on_sop"
-
-        return ChatTurnResult(
-            event_type="final_answer",
-            assistant_text=(
-                sop_result.answer
-                + "\n\n[This chat is locked to the selected company's SOP.]"
-            ),
-            state=state,
-            raw_result=agent_result,
-        )
+    answer = await answer_from_sop(pending_question, resolved_link)
+    return result("final_answer", f"{answer.answer}\n\n[Locked to {company_name}]")

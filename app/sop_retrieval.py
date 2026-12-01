@@ -9,8 +9,12 @@ from openai import OpenAIError
 
 from app.embeddings import EMBEDDING_MODEL, get_embeddings_for_texts
 
-DATA_ROOT = Path(__file__).resolve().parents[1] / "data"
-INDEX_PATH = DATA_ROOT / "sop_index.sqlite"
+from app.config.config import load_settings
+
+settings = load_settings()
+DATA_ROOT = settings.data_dir
+INDEX_PATH = settings.index_path
+
 FORMAT_VERSION = "2"
 VECTOR_DTYPE = np.dtype("<f4")
 
